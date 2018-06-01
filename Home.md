@@ -6,6 +6,5 @@
 ***
 
 
-**Разработчики:** [Бахарев Максим Евгеньевич](https://github.com/Maksim-Bakharev), [Коротеев Максим Сергеевич](https://github.com/yellown1gga), [Пащенко Андрей Дмитриевич](https://github.com/Andrew-Pashchenko).
-***
+**Разработчики:** [Бахарев Максим Евгеньевич](https://github.com/Maksim-Bakharev), [Коротеев Максим Сергеевич](https://github.com/yellown1gga).
 
